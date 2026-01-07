@@ -1,0 +1,7 @@
+/// API endpoint constants
+class ApiConstants {
+  ApiConstants._();
+
+  static const String baseUrl = 'https://api.example.com';
+  static const String loginEndpoint = '/auth/login';
+}
